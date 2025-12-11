@@ -1,0 +1,9 @@
+{
+    "appId": "com.colorblitz.game",
+    "appName": "ColorBlitz",
+    "webDir": ".",
+    "bundledWebRuntime": false,
+    "server": {
+        "androidScheme": "https"
+    }
+}
